@@ -1,0 +1,99 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs
+!/broadcast
+/broadcast/*/31337/
+/broadcast/**/dry-run/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+lib/
+!lib/forge-std/
+
+# Coverage
+coverage/
+coverage.json
+lcov.info
+
+# Gas snapshots
+.gas-snapshot
+
+# Flattened files
+flattened/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build artifacts
+artifacts/
+typechain/
+typechain-types/
+
+# Deploy artifacts that might contain sensitive info
+broadcast/
+deployments/
+
+# Local test files
+test/local/
+
+# IDE and editor files
+*.sublime-*
+.vscode/settings.json
+.vim/
+*.vim
+
+# Python artifacts (if using with brownie)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Analysis reports
+analysis/
+slither-report/
+mythril-report/
+
+# Hardhat artifacts (in case of mixed tooling)
+artifacts/
+cache/
+typechain-types/
+
+# Foundry specific
+foundry.lock
